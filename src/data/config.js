@@ -9,7 +9,7 @@
 // Paste the Web App URL from your Google Apps Script deployment (same URL for
 // both sites: the script tells the two RSVP sheets apart using the event id).
 export const APPS_SCRIPT_URL =
-  'https://script.google.com/macros/s/REPLACE_WITH_YOUR_DEPLOYMENT_ID/exec'
+  'https://script.google.com/macros/s/AKfycbwD5dN7JhMGjLoWT3A5KgpZgA79HnijaKYEt0qliQfz9GR4n--4J1jB19XpJvTlC11r7w/exec'
 
 // Optional: must match SHARED_SECRET in apps-script/Code.gs. Leave blank to skip.
 export const RSVP_SECRET = ''
