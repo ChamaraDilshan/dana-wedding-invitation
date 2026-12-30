@@ -1,0 +1,26 @@
+{
+  "name": "wedding-invitation-sites",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode wedding",
+    "dev:wedding": "vite --mode wedding",
+    "dev:homecoming": "vite --mode homecoming",
+    "build": "vite build --mode wedding",
+    "build:wedding": "vite build --mode wedding",
+    "build:homecoming": "vite build --mode homecoming",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1"
+  }
+}

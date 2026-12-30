@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Defaults for the very first paint; main.jsx overrides these from the
+   active event's theme before React renders. */
+:root {
+  --c-paper: 255 253 248;
+  --c-ink: 28 22 18;
+  --c-primary: 154 106 20;
+  --c-accent: 188 139 40;
+  --c-gold: 201 150 47;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(var(--c-paper));
+  color: rgb(var(--c-ink));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.tracking-wide-label {
+  letter-spacing: 0.25em;
+}
+
+/* On mobile the mandala sits under the photo, so let it fade in from the top
+   instead of starting with a hard edge. Desktop keeps the card's look. */
+.mandala-fade {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 28%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 28%);
+}
+@media (min-width: 768px) {
+  .mandala-fade {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* Gentle pulse ring for the "Open Invitation" button */
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(1.14, 1.55); opacity: 0; }
+}
+.pulse-ring {
+  animation: pulse-ring 2s ease-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse-ring { display: none; }
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid rgb(var(--c-gold));
+  outline-offset: 2px;
+}
